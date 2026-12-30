@@ -1,8 +1,5 @@
 # 🔥 Arduino Flame and Temperature Alarm System
 
-![Arduino Project](project-Image.jpeg)
-![Arduino Project](project-Image_Sideview.jpeg)
-
 ### An Arduino and Python Based Monitoring and Alert System
 
 ## 📌 About the Project
