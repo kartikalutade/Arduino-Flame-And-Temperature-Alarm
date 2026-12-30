@@ -123,6 +123,32 @@ The hardware components are connected to Arduino UNO R4 Minima.
 | DHT11 Data | D2 |
 | I2C LCD | SDA and SCL |
 
+## ⚠️ Limitations
+
+- The system is an educational prototype.
+- Sensor readings may vary depending on the environment.
+- The email notification feature requires a working internet connection.
+- This prototype is not a certified fire safety system.
+
+## 🚀 Installation and Setup
+
+1. Clone this repository.
+2. Open the Arduino sketch in Arduino IDE.
+3. Install the required Arduino libraries.
+4. Upload the Arduino program.
+5. Install Python and the required Python packages.
+6. Configure the required Gmail environment variables.
+7. Update the serial port according to your Arduino connection.
+8. Run the Python program.
+
+## 👩‍💻 Author
+
+Kartika Abhijeet Lutade
+
+B.Tech Student | AI & ML Enthusiast
+
+Interested in Arduino, Python, IoT and Embedded Systems.
+
 ---
 
 ⭐ Thank you for visiting this repository!
