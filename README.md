@@ -110,6 +110,19 @@ Developed as a hands-on electronics and programming project.
 
 **Technologies:** Arduino | Python | Embedded Systems | Electronics
 
+## 🔌 Circuit Connections
+
+The hardware components are connected to Arduino UNO R4 Minima.
+
+| Component | Arduino Pin |
+|---|---|
+| Flame Sensor | D8 |
+| Buzzer | D4 |
+| LED | D13 |
+| Reset Button | D6 |
+| DHT11 Data | D2 |
+| I2C LCD | SDA and SCL |
+
 ---
 
 ⭐ Thank you for visiting this repository!
