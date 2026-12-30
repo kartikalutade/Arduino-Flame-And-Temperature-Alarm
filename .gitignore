@@ -1,0 +1,24 @@
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Environment variables and passwords
+.env
+.env.*
+
+# VS Code settings
+.vscode/
+
+# Temporary files
+*.tmp
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Arduino compiled files
+*.hex
+*.elf
+*.bin
